@@ -12,10 +12,9 @@
 *or Tunglio, or Solrikuriku, or Termensol, or Solanum*<br />
 *or... just Sol*<br />
   
-she/her | 26 | ENG/RU <br />
+she/her | 27 | ENG/RU <br />
 (๑ > ᴗ < ๑) <br />
 <br />
-Main interests: graphics programming, c++, math, metal music, fuck web programming, beer, Dostoevsky, crying in my pillow, art.
 
 Основные проекты:<br />
 🌻[2D САПР для конструирования верха обуви](https://github.com/Solrikuriku/2D-CAD-Shoes)<br />
