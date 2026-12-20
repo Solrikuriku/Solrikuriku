@@ -1,5 +1,6 @@
 <div align="center">
-
+  
+<img width="430" height="55" alt="hangingstars" src="https://github.com/user-attachments/assets/7d878406-d969-4fce-9072-7ee49a4a1471" />
 <img width="600" height="36" alt="sparkles1" src="https://github.com/user-attachments/assets/69f7f36b-d74f-4d01-a15f-1ff83a820762" /><br />
 
 <img width="98" height="100" alt="sparkles-sparkle" src="https://github.com/user-attachments/assets/1840f620-a484-493f-8b29-5fa1fd32a40a" />
