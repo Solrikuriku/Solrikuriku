@@ -16,6 +16,10 @@ she/her | 27 | ENG/RU <br />
 (๑ > ᴗ < ๑) <br />
 <br />
 
+<img width="198" height="200" alt="sparkles-sparkle" src="https://github.com/user-attachments/assets/1840f620-a484-493f-8b29-5fa1fd32a40a" />
+<img width="90" height="60" alt="cinnamoroll-sanrio" src="https://github.com/user-attachments/assets/bcd2ae45-3d81-4d32-b41c-11fe9fa5654a" />
+
+
 master of Goldberg machines<br />
 
 Основные проекты:<br />
